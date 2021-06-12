@@ -6,6 +6,4 @@
 ## 1.CD command 
 
 * The cd (“change directory”) command is used to change the current working directory in Linux and other Unix-like operating systems. It is one of the most basic and frequently used commands when working on the Linux terminal.
-
-
 ![](https://github.com/akshay385/beginners-guide-to-UBUNTU-LINUX/blob/main/screenshots/cd.png)
