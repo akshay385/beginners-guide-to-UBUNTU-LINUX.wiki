@@ -29,7 +29,7 @@
 
 ## 6.cat command
 * **cat is a standard Unix utility that reads files sequentially, writing them to standard output. The name is derived from its function to concatenate files.**
-* **it displays the contents of the file
+* **it displays the contents of the file**
 ## 6.cp command
 * **Copy Command. It will copy a file or directory. It is similar to Copy-Paste in GUI.**
 * **here i have two files named file1 and file2 and i have used cat to display the contents and then cp to copy the content from one file to another file** 
