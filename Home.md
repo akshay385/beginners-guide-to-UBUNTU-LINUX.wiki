@@ -27,11 +27,15 @@
 * **you can see the below image where the directory ubuntu has been removed after using rmdir command**
 ![](https://github.com/akshay385/beginners-guide-to-UBUNTU-LINUX/blob/main/screenshots/rmdir.png)
 
-## 6.cat command
+## 6.cat and cp command
 * **cat is a standard Unix utility that reads files sequentially, writing them to standard output. The name is derived from its function to concatenate files.**
 * **it displays the contents of the file**
-## 6.cp command
 * **Copy Command. It will copy a file or directory. It is similar to Copy-Paste in GUI.**
 * **here i have two files named file1 and file2 and i have used cat to display the contents and then cp to copy the content from one file to another file** 
 ![](https://github.com/akshay385/beginners-guide-to-UBUNTU-LINUX/blob/main/screenshots/Screenshot%20from%202021-06-03%2012-51-16.png)
 
+## 7.man command
+* **Ubuntu will help you instantly and has a built in manual. Simply apend any command with man or type executes man. e.g. man mkdir
+it provides the details of the command suppose if you want to get some details of mkdir command in that case you can use man mkdir as shown below**
+![](https://github.com/akshay385/beginners-guide-to-UBUNTU-LINUX/blob/main/screenshots/Screenshot%20from%202021-06-13%2012-20-16.png)
+![](https://github.com/akshay385/beginners-guide-to-UBUNTU-LINUX/blob/main/screenshots/Screenshot%20from%202021-06-13%2012-20-19.png)
